@@ -260,15 +260,6 @@ PermissionManager.instance().with(this).request(new OnPermissionCallback() {
 - RxPermissions：权限管理核心类，该类通过传入 `Activity` 获取一个 `Fragment` 来进行权限申请回调处理，提供了一系列权限申请的方法，有多个权限单独处理回调和统一处理回调的方式，分别是 `requestEach` 和 `request` 方式。
 - RxPermissionsFragment：权限申请回调处理 `Fragment`。
 
-## UI（UI模块，包含万能适配器、视图切换）
-该模块包含万能适配器和试图切换功能。适配器部分采用 `ViewHolder` 来管理数据的装载和展示，将数据与展示分离，提供了 `DataHelper` 接口来装载数据，`ViewHelper` 接口来处理 `UI` 的展示。其中的 `HelperAdapter` 提供了适配器的常用方法，基本能满足适配器的常用需求。
-视图切换部分由 `StatusLayoutManager` 统一管理，通过传入相关配置进行视图展示处理。内部提供了 `OnRetryListener` 重试监听和 `OnStatusViewListener` 试图切换监听，并定义了一个自定义视图 `StatusLayout` 用来展示以下五种视图：
-- CONTENT：内容视图；
-- LOADING：加载视图；
-- EMPTY：空视图；
-- NETWORK_ERROR：网络错误视图；
-- OTHER_ERROR：其他错误视图。
-
 ## 最后
 
 到此，`XSnow` 框架的所有模块就介绍完毕了，不知各位朋友是否对该框架有了更深入的了解。
