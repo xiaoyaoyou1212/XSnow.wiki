@@ -1,11 +1,12 @@
+# [详细使用介绍](https://github.com/xiaoyaoyou1212/XSnow/wiki/%E8%AF%A6%E7%BB%86%E4%BD%BF%E7%94%A8%E4%BB%8B%E7%BB%8D)
 
-## 网络
+## [网络](https://github.com/xiaoyaoyou1212/XSnow/wiki/%E8%AF%A6%E7%BB%86%E4%BD%BF%E7%94%A8%E4%BB%8B%E7%BB%8D#%E7%BD%91%E7%BB%9C)
 
 ### 简介
 
 ### 使用介绍
 
-#### 1、初始化
+#### 初始化
 - 简易初始化
 
 - 配置全局请求头
@@ -34,7 +35,7 @@
 
 - 示例
 
-#### 2、一般GET请求
+#### 一般GET请求
 - 基础调用
 
 - 配置请求参数
@@ -55,7 +56,7 @@
 
 - 请求示例
 
-#### 3、一般POST请求
+#### 一般POST请求
 - 基础调用
 
 - 配置请求参数
@@ -82,15 +83,15 @@
 
 - 请求示例
 
-#### 4、自定义Retrofit请求
+#### 自定义Retrofit请求
 
 - 请求示例
 
-#### 5、带ApiResult结构GET请求
+#### 带ApiResult结构GET请求
 
 - 使用示例
 
-#### 6、带ApiResult结构POST请求
+#### 带ApiResult结构POST请求
 
 - 使用示例
 
@@ -122,11 +123,11 @@
 
 - 配置上传的流
 
-### 使用示例：
+### 使用示例
 
-- 上传示例：
+- 上传示例
 
-- 下载示例：
+- 下载示例
 
 ## 缓存
 
